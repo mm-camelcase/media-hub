@@ -1,15 +1,23 @@
-# media-hub
+<h1 align="center">media-hub</h1>
 
-Video files used by project READMEs, served by GitHub Pages from the `gh-pages` branch. It holds two MP4s.
+<p align="center">
+  <strong>Video files for project READMEs.</strong><br>
+  Served by GitHub Pages from the <code>gh-pages</code> branch. It holds two MP4s.
+</p>
 
-| | |
-| --- | --- |
-| **Status** | Live. Both videos open at the links below. |
-| **Stack** | MP4 files, GitHub Pages |
-| **Run it** | Nothing to run. These are video files. |
-| **Check it** | No automated check. Compare `git ls-files videos` with the table below. |
-| **For agents** | [`AGENTS.md`](https://github.com/mm-camelcase/media-hub/blob/gh-pages/AGENTS.md) |
-| **Licence** | No licence file. |
+<p align="center">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-555555?logo=githubpages&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#videos">Videos</a> ·
+  <a href="#work-on-it">Work on it</a> ·
+  <a href="https://github.com/mm-camelcase/media-hub/blob/gh-pages/AGENTS.md">For agents</a>
+</p>
+
+**Status:** live. Both videos open at the links below. There is nothing to run, and there is no licence file.
+
+**Stack:** MP4 files, GitHub Pages.
 
 ## Videos
 
