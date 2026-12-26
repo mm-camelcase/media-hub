@@ -1,0 +1,5 @@
+# GitHub Pages builds this branch with Jekyll.
+# Keep the agent rule files out of the published site.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
