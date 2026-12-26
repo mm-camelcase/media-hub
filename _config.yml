@@ -3,3 +3,11 @@
 exclude:
   - AGENTS.md
   - CLAUDE.md
+
+# The README opens with an HTML title. Jekyll reads a page title only from a
+# Markdown heading, so without this the theme prints the site name a second time.
+defaults:
+  - scope:
+      path: ""
+    values:
+      title: media-hub
